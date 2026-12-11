@@ -46,7 +46,7 @@ opc-daguanjia-Alan/
 将仓库克隆到对应工具的 skills 目录即可使用:
 
 ```bash
-git clone https://github.com/<你的GitHub用户名>/opc-daguanjia-Alan.git
+git clone https://github.com/malfite-labs/opc-daguanjia-Alan.git
 ```
 
 然后把整个目录放到你的 Agent 技能目录中 (例如 `.claude/skills/opc-daguanjia-alan/` 或对应平台的 `skills/` 目录)。
